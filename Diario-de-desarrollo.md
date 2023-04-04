@@ -3,7 +3,7 @@
 * Cambiado el sistema de registro para que ahora utilice el backend definitivo y cree una nueva partida en el momento
 ## Problemas
 
-* Cors bloqueaba cualquier petición a la api en local SOLUCIÓN: Autorizar la web desde el servidor
+* 01: Cors bloqueaba cualquier petición a la api en local SOLUCIÓN: Autorizar la web desde el servidor
 
 # 03/04
 
@@ -13,8 +13,18 @@
 * Modificado el uso del localStorage, ahora usa el id de la partida en lugar del nombre de usuario
 
 ## Problemas
-* Dificultad a la hora de recuperar los datos de partida al usar el nombre de usuario. SOLUCIÓN: Usar el id de partida para vincular con las demás tablas, para ello fue necesario modificar el backend para que ahora devolviese también la id de partida en la llamada a la api del login
+* 02: Dificultad a la hora de recuperar los datos de partida al usar el nombre de usuario. SOLUCIÓN: Usar el id de partida para vincular con las demás tablas, para ello fue necesario modificar el backend para que ahora devolviese también la id de partida en la llamada a la api del login
+
+
 
 ## Nuevas librerias
 
 * emailJS para el envio de correos en la zona de contactos
+
+# 04/04
+
+* Modificada la carga de datos de partida y lenguajes para que usen el nuevo backend
+
+## Problemas
+
+* 03: A la hora de recuperar los datos de los lenguajes de una partida, a pesar de que dentro de la función devuelve los datos bien, cuando se quieren usar dichos datos resulta que son una promesa SOLUCIÓN: En proceso
