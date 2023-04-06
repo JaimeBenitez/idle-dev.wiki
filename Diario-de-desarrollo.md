@@ -28,3 +28,7 @@
 ## Problemas
 
 * 03: A la hora de recuperar los datos de los lenguajes de una partida, a pesar de que dentro de la función devuelve los datos bien, cuando se quieren usar dichos datos resulta que son una promesa SOLUCIÓN: En proceso
+
+# 05/04
+
+* Solución al problema 03: unificarlo todo en una misma función
