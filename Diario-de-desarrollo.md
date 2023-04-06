@@ -32,3 +32,11 @@
 # 05/04
 
 * Solución al problema 03: unificarlo todo en una misma función
+
+# 06/04
+
+* Adaptado el sistema de guardar partida para el nuevo backend
+
+## Problemas
+
+* 04: A la hora de cargar los datos guardados no cargaba el precio actual ni el beneficio de cada teccnologia, debido a que la función asincrona no habia terminado de cargar cuando se pedían los datos para cargar. SOLUCIÓN: Usar await para decirle al programa que espere a que la función que carga los datos de la api haya terminado antes de continuar
