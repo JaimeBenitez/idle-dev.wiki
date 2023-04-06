@@ -36,7 +36,8 @@
 # 06/04
 
 * Adaptado el sistema de guardar partida para el nuevo backend
+* Añadidos logos desde el front
 
 ## Problemas
 
-* 04: A la hora de cargar los datos guardados no cargaba el precio actual ni el beneficio de cada teccnologia, debido a que la función asincrona no habia terminado de cargar cuando se pedían los datos para cargar. SOLUCIÓN: Usar await para decirle al programa que espere a que la función que carga los datos de la api haya terminado antes de continuar
+* 04: A la hora de cargar los datos guardados no cargaba el precio actual ni el beneficio de cada tecnología, debido a que la función asíncrona no había terminado de cargar cuando se pedían los datos para cargar. SOLUCIÓN: Usar await para decirle al programa que espere a que la función que carga los datos de la api haya terminado antes de continuar
