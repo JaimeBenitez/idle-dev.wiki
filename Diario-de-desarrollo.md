@@ -41,3 +41,7 @@
 ## Problemas
 
 * 04: A la hora de cargar los datos guardados no cargaba el precio actual ni el beneficio de cada tecnología, debido a que la función asíncrona no había terminado de cargar cuando se pedían los datos para cargar. SOLUCIÓN: Usar await para decirle al programa que espere a que la función que carga los datos de la api haya terminado antes de continuar
+
+# 10/04
+
+* Añadida navbar con las tabs que nos permitiran navegar entre los menús de juego
