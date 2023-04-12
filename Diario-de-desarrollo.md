@@ -45,3 +45,8 @@
 # 10/04
 
 * Añadida navbar con las tabs que nos permitiran navegar entre los menús de juego
+
+# 12/04
+
+* Añadido cambio de tab
+* Añadido scroll al tab de tecnologias
