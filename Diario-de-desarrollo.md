@@ -50,3 +50,7 @@
 
 * Añadido cambio de tab
 * Añadido scroll al tab de tecnologias
+
+# 13/04
+
+* Añadida primera carga de empresas
