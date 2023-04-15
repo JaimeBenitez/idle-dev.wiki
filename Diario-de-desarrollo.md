@@ -54,3 +54,8 @@
 # 13/04
 
 * Añadida primera carga de empresas
+
+# 15/04
+
+* Añadido el contenido del tab de listado de empresas
+* Componente de detalle de empresas construido y recibe los datos correctamente, faltan los estilos
