@@ -59,3 +59,6 @@
 
 * Añadido el contenido del tab de listado de empresas
 * Componente de detalle de empresas construido y recibe los datos correctamente, faltan los estilos
+
+# 17/04
+* añadidos estilos al detalle de empresa, faltan algunos estilos por retocar de aqui
