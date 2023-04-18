@@ -61,4 +61,10 @@
 * Componente de detalle de empresas construido y recibe los datos correctamente, faltan los estilos
 
 # 17/04
+
 * Añadidos estilos al detalle de empresa, faltan algunos estilos por retocar de aqui
+
+# 18/04
+
+* Comienzo de función para la creación de trabajadores
+* Utilidad generación aleatoria de nombres, falta revisar nombres de hombre
