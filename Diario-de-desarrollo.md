@@ -68,3 +68,8 @@
 
 * Comienzo de función para la creación de trabajadores
 * Utilidad generación aleatoria de nombres, falta revisar nombres de hombre
+
+# 19/04
+
+* Terminada la utilidad de generación aleatoria de nombres e implementada la generación aleatoria del primer trabajador con su lenguaje
+* Carga de datos de trabajadores y sus lenguajes
