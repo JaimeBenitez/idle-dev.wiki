@@ -73,3 +73,13 @@
 
 * Terminada la utilidad de generación aleatoria de nombres e implementada la generación aleatoria del primer trabajador con su lenguaje
 * Carga de datos de trabajadores y sus lenguajes
+
+# 21/04
+
+* Refactorizada obtención de datos de usuario y Lenguajes
+
+## Problemas
+
+* 05: Código de la pantalla de juego absurdamente extenso SOLUCIÓN: Separar el código de obtención de datos en diferentes servicios y utilidades
+
+
