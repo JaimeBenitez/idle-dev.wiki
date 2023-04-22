@@ -82,4 +82,7 @@
 
 * 05: Código de la pantalla de juego absurdamente extenso SOLUCIÓN: Separar el código de obtención de datos en diferentes servicios y utilidades
 
+# 22/04
+
+* Refactorizadas la mayoria de funciones de la pantalla de juego. Añadido el sexo a los trabajadores para en un futuro escoger su logo
 
