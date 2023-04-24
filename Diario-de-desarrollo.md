@@ -86,3 +86,6 @@
 
 * Refactorizadas la mayoria de funciones de la pantalla de juego. Añadido el sexo a los trabajadores para en un futuro escoger su logo
 
+# 24/04
+
+* Refactorización de la función de guardado. Listado final de trabajadores funcionando
