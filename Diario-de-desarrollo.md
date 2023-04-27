@@ -89,3 +89,8 @@
 # 24/04
 
 * Refactorización de la función de guardado. Listado final de trabajadores funcionando
+
+# 27/04
+
+## Problemas
+* 06: El post de trabajadores no funciona al ser multiparte, se ha procedido a cambiar la elección de avatar y toda su lógica del front al back, aun asi el problema persiste
