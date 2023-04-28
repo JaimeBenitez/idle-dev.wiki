@@ -93,4 +93,14 @@
 # 27/04
 
 ## Problemas
-* 06: El post de trabajadores no funciona al ser multiparte, se ha procedido a cambiar la elección de avatar y toda su lógica del front al back, aun asi el problema persiste
+
+* 06: El post de trabajadores no funciona al ser multipart
+
+# 28/04
+
+* Terminada lista de trabajadores y componente base de detalle de trabajador creado, faltan los estilos
+
+## Soluciones
+
+* 06: Se ha procedido a cambiar la elección de avatar del trabajador y toda su lógica del front al back
+
