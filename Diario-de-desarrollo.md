@@ -104,3 +104,6 @@
 
 * 06: Se ha procedido a cambiar la elección de avatar del trabajador y toda su lógica del front al back
 
+# 02/05
+
+* Refactor en nombres de archivos, añadidos algunos estilos al detalle de trabajador y nuevo componente de listado de tecnologias para pantallas de detalle
