@@ -107,3 +107,7 @@
 # 02/05
 
 * Refactor en nombres de archivos, añadidos algunos estilos al detalle de trabajador y nuevo componente de listado de tecnologias para pantallas de detalle
+
+# 03/05
+
+* Modificados los logos de tecnologías para que ahora vengan desde el backend. Añadidos estilos a la vista de detalle del trabajador
