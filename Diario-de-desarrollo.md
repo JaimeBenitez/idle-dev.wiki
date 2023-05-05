@@ -111,3 +111,7 @@
 # 03/05
 
 * Modificados los logos de tecnologías para que ahora vengan desde el backend. Añadidos estilos a la vista de detalle del trabajador
+
+# 05/05
+
+* Añadido campo de mejoras al detalle del trabajador. Creado servicio de mejoras y modificado el listado final de trabajadores
