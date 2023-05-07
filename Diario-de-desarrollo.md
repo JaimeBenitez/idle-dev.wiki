@@ -115,3 +115,7 @@
 # 05/05
 
 * Añadido campo de mejoras al detalle del trabajador. Creado servicio de mejoras y modificado el listado final de trabajadores
+
+# 07/05
+
+* Lógica de desbloqueo y subida de nivel de empresas así como poder guardarlas al guardar partida implementadas y funcionando
