@@ -119,3 +119,7 @@
 # 07/05
 
 * Lógica de desbloqueo y subida de nivel de empresas así como poder guardarlas al guardar partida implementadas y funcionando
+
+# 08/05
+
+* Arreglado problema con el scroll de las tecnologías en el que las primeras no se veían
