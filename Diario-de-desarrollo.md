@@ -123,3 +123,8 @@
 # 08/05
 
 * Arreglado problema con el scroll de las tecnologías en el que las primeras no se veían
+
+# 09/05
+
+* Arreglado parseador, ahora llega a decillones
+* Arreglada visualización y desbloqueo de empresas. Ahora se muestran todos los logos
