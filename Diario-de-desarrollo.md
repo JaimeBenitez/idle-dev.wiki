@@ -128,3 +128,8 @@
 
 * Arreglado parseador, ahora llega a decillones
 * Arreglada visualización y desbloqueo de empresas. Ahora se muestran todos los logos
+
+# 10/05
+
+* Ahora los slots de trabajadores disponibles son el compendio de todos los slots que brindan las empresas desbloqueadas
+* Añadido botón de Contratar al listado de trabajadores que dispara un modal
