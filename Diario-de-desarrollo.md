@@ -133,3 +133,11 @@
 
 * Ahora los slots de trabajadores disponibles son el compendio de todos los slots que brindan las empresas desbloqueadas
 * Añadido botón de Contratar al listado de trabajadores que dispara un modal
+
+# 12/05
+
+* Añadidas funciones a los servicios para contratar trabajadores, aun por testar.
+
+* La pantalla de contratación ya recibe info de 3 trabajadores generados de manera aleatoria. Falta diseñar la pantalla en condiciones, ver como calcular el precio de contratación y testear si funcionan bien las funciones de los servicios
+
+* Ahora solo se permite contratar mas trabajadores si tienes slots suficientes
