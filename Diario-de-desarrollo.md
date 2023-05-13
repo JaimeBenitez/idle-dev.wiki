@@ -141,3 +141,7 @@
 * La pantalla de contratación ya recibe info de 3 trabajadores generados de manera aleatoria. Falta diseñar la pantalla en condiciones, ver como calcular el precio de contratación y testear si funcionan bien las funciones de los servicios
 
 * Ahora solo se permite contratar mas trabajadores si tienes slots suficientes
+
+# 13/05
+
+* Creado modal de contratación de trabajadores e implementada lógica de contratación 
