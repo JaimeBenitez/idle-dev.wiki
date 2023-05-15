@@ -149,3 +149,7 @@
 # 14/05
 
 * Arreglados estilos de lista de trabajadores y vista de detalle. Arreglado bug en el que la generación de dinero por segundo aumentaba al contratar un trabajador en lugar de disminuir
+
+# 15/05
+
+* Añadidos modales de trabajadores y lenguajes a la pestaña de entrenamiento
