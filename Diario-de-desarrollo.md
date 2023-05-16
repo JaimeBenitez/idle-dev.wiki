@@ -153,3 +153,7 @@
 # 15/05
 
 * Añadidos modales de trabajadores y lenguajes a la pestaña de entrenamiento
+
+# 16/05
+
+* Se ha añadido logica para crear el listado de entrenamiento, se ha probado rapidamente pero da un error de CORS, revisarlo
