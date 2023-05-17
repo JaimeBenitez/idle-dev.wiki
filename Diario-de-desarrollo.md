@@ -156,4 +156,8 @@
 
 # 16/05
 
-* Se ha añadido logica para crear el listado de entrenamiento, se ha probado rapidamente pero da un error de CORS, revisarlo
+* Se ha añadido lógica para crear el listado de entrenamiento, se ha probado rápidamente pero da un error de CORS, revisarlo
+
+# 17/05
+
+* Arreglado problema de CORS, aunque ahora da problemas al sacar las variables de la función
