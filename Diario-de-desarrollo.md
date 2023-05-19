@@ -161,3 +161,7 @@
 # 17/05
 
 * Arreglado problema de CORS, aunque ahora da problemas al sacar las variables de la función
+
+# 18/05
+
+* Arreglado el problema con las variables y añadida la vista de info del entrenamiento, falta que al terminar el temporizador dispare la subida de nivel
