@@ -171,3 +171,13 @@
 ## PROBLEMAS
 
 * 06: La subida de nivel se dispara correctamente y el elemento desaparece, pero si cambias de pestaña a mitad se rompe
+
+# 21/05
+
+* Terminada sección entrenamiento
+* Ahora empresas recibe una lista de tecnologías a la que afecta, todo listo para aplicar los bonos
+
+## SOLUCIÓN
+
+* 06: Se ha pasado toda la lógica al game
+
