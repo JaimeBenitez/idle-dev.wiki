@@ -181,3 +181,7 @@
 
 * 06: Se ha pasado toda la lógica al game
 
+# 22/05
+
+* Añadidos efectos de empresas a la generación de recursos
+
