@@ -185,3 +185,7 @@
 
 * Añadidos efectos de empresas a la generación de recursos
 
+# 24/05
+
+* Implementado sistema de desbloqueo de mejoras
+
