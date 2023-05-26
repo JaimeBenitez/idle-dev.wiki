@@ -189,3 +189,8 @@
 
 * Implementado sistema de desbloqueo de mejoras
 
+# 26/05
+
+* Modificada la pantalla de detalle del trabajador de manera que ahora esta preparada para recibir múltiples tecnologías y mejoras con respectivos scrolleables
+* Refactorizados muchos de los switches a objetos literales
+* Añadida la limitación de numero de niveles al entrenamiento
