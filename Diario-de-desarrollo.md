@@ -194,3 +194,10 @@
 * Modificada la pantalla de detalle del trabajador de manera que ahora esta preparada para recibir múltiples tecnologías y mejoras con respectivos scrolleables
 * Refactorizados muchos de los switches a objetos literales
 * Añadida la limitación de numero de niveles al entrenamiento
+
+# 27/05
+
+* Corregido un error que no creaba correctamente un usuario al registrarte
+* Corregido un error que no creaba los datos correctamente al cargar la partida de un jugador por primera vez
+* Añadido efecto de mejoras en recursos y bonos intermedios
+* Ahora las mejoras y las empresas realizan su efecto sin necesidad de recargar página
