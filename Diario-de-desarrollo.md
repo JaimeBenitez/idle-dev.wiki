@@ -201,3 +201,4 @@
 * Corregido un error que no creaba los datos correctamente al cargar la partida de un jugador por primera vez
 * Añadido efecto de mejoras en recursos y bonos intermedios
 * Ahora las mejoras y las empresas realizan su efecto sin necesidad de recargar página
+* Añadido modal de subida de nivel de empresas
