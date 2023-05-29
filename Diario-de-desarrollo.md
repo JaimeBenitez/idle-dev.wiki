@@ -202,3 +202,10 @@
 * Añadido efecto de mejoras en recursos y bonos intermedios
 * Ahora las mejoras y las empresas realizan su efecto sin necesidad de recargar página
 * Añadido modal de subida de nivel de empresas
+
+# 29/05
+
+* Corregido error visual con los temporizadores de entrenamiento
+* Función de guardado modificada para que se ejecute cada 2 min en lugar de al pulsar un botón. También se lanza al subir de nivel una empresa
+* Creada pantalla de edición de usuario, faltan algunas funcionalidades
+
