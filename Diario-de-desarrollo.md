@@ -209,3 +209,7 @@
 * Función de guardado modificada para que se ejecute cada 2 min en lugar de al pulsar un botón. También se lanza al subir de nivel una empresa
 * Creada pantalla de edición de usuario, faltan algunas funcionalidades
 
+# 30/05
+
+* Añadida pantalla de edición de usuario
+* Añadido campo avatar con preview a la edición de usuario y al registro
