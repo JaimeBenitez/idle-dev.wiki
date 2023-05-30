@@ -212,4 +212,4 @@
 # 30/05
 
 * Añadida pantalla de edición de usuario
-* Añadido campo avatar con preview a la edición de usuario y al registro
+* Añadido campo avatar con preview a la edición de usuario y al registro y restringido para que solo se puedan subir imagenes
