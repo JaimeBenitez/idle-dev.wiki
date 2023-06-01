@@ -224,4 +224,6 @@
 
 # 01/06
 
-* Subida de avatares funcionando SOLUCION 07: Usar blob para convertir la parte JSON en un archivo y realizar la subida con Formdata obviando los headers. 
+* Subida de avatares funcionando 
+
+## SOLUCION 07: Usar blob para convertir la parte JSON en un archivo y realizar la subida con Formdata obviando los headers. 
