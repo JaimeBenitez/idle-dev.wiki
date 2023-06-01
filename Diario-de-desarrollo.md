@@ -213,3 +213,15 @@
 
 * Añadida pantalla de edición de usuario
 * Añadido campo avatar con preview a la edición de usuario y al registro y restringido para que solo se puedan subir imagenes
+
+# 31/05
+
+* Añadida subida de avatar a registro y edición de usuario
+
+## PROBLEMAS
+
+* 07: La subida de avatares no se edectuaba desde el cliente por un error que no detectaba los boundry del multipart
+
+# 01/06
+
+* Subida de avatares funcionando SOLUCION 07: Usar blob para convertir la parte JSON en un archivo y realizar la subida con Formdata obviando los headers. 
