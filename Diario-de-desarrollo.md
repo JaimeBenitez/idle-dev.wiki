@@ -228,3 +228,7 @@
 
 ## SOLUCION 07
 * Usar blob para convertir la parte JSON en un archivo y realizar la subida con Formdata obviando los headers. 
+
+# 03/06
+
+* Ahora el avatar del usuario se muestra en la esquina superior izquierda
