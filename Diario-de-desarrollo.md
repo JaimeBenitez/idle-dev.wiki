@@ -232,3 +232,9 @@
 # 03/06
 
 * Ahora el avatar del usuario se muestra en la esquina superior izquierda
+
+# 09/06
+
+* Seguridad con JWT completamente funcional
+* Redirecciones validando JWT
+* Modificada la pantalla de edición de usuario, ahora el nombre de usuario esta deshabilitado y la antigua contraseña ya no debe ponerse
