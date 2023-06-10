@@ -238,3 +238,9 @@
 * Seguridad con JWT completamente funcional
 * Redirecciones validando JWT
 * Modificada la pantalla de edición de usuario, ahora el nombre de usuario esta deshabilitado y la antigua contraseña ya no debe ponerse
+
+# 10/06
+
+* Añadido diseño responsivo mobile, probado en iphone 12 pro y iphone 14 pro
+* Corregido el texto del boton de edición de usuario, ahora dice Guardar
+* Corregido bug que impedía que los trabajadores subieran de nivel en un nivel avanzado que no desbloquea mejora
