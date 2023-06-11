@@ -244,3 +244,10 @@
 * Añadido diseño responsivo mobile, probado en iphone 12 pro y iphone 14 pro
 * Corregido el texto del boton de edición de usuario, ahora dice Guardar
 * Corregido bug que impedía que los trabajadores subieran de nivel en un nivel avanzado que no desbloquea mejora
+
+# 11/06
+
+* La función de registro se ha pasado a los servicios
+* Tras numerosas pruebas con el despliegue ya se ha preparado la app para funcionar en PROD
+
+# MVP TERMINADO
